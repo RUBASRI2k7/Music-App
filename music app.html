@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Player UI</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #c5d8f7, #072772);
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        .player {
+            background-color: #111827;
+            color: white;
+            width: 300px;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        .player h1 {
+            font-size: 18px;
+            color: #94a3b8;
+        }
+
+        .player img {
+            width: 250px;
+            height: 250px;
+            border-radius: 15px;
+            margin: 15px 0;
+            object-fit: cover;
+        }
+
+        .player h2 {
+            font-size: 20px;
+            margin: 5px 0;
+        }
+
+        .player p {
+            color: #9ca3af;
+            margin-bottom: 15px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 6px;
+            background-color: #374151;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 15px 0;
+        }
+
+        .progress {
+            width: 35%;
+            height: 100%;
+            background-color: #22c55e;
+            transition: width 0.4s ease;
+        }
+
+        .time {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+
+        .controls {
+            margin-top: 20px;
+        }
+
+        .controls button {
+            background-color: #1f2937;
+            border: none;
+            color: white;
+            font-size: 20px;
+            padding: 12px;
+            margin: 0 8px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .controls button:hover {
+            background-color: #22c55e;
+            transform: scale(1.1);
+        }
+
+        .controls .play {
+            font-size: 24px;
+            background-color: #22c55e;
+        }
+
+        .controls .play:hover {
+            background-color: #16a34a;
+        }
+
+        @media (max-width: 400px) {
+            .player {
+                width: 90%;
+            }
+
+            .player img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="player">
+        <h1>Now Playing</h1>
+
+        <!-- Make sure this image is in the same folder -->
+        <img src="ar img.jpg" alt="Album Image">
+
+        <h2>A.R. Rahman's Album</h2>
+        <p>A.R. Rahman</p>
+
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+
+        <div class="time">
+            <p>0:45</p>
+            <p>3:30</p>
+        </div>
+
+        <div class="controls">
+            <button>⏮</button>
+            <button class="play">▶</button>
+            <button>⏭</button>
+        </div>
+    </div>
+
+</body>
+</html>
